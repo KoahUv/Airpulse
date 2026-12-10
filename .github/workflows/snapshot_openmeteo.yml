@@ -1,0 +1,32 @@
+name: snapshot_openmeteo
+
+# Job TẠM: lưu dự báo Open-Meteo as-issued mỗi giờ vào raw.raw_payloads.
+# Gỡ khi hourly_pipeline.yml có connector Open-Meteo chính thức.
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # phút lẻ, tránh giờ tròn GitHub hay trễ
+  workflow_dispatch:
+
+concurrency:
+  group: snapshot_openmeteo
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install httpx python-dotenv pyyaml "psycopg[binary]"
+
+      - name: Snapshot Open-Meteo
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python scripts/snapshot_openmeteo.py

@@ -1,0 +1,55 @@
+{
+  "status": "ok",
+  "data": [
+    {
+      "lat": 21.01525,
+      "lon": 105.80013,
+      "uid": 13026,
+      "aqi": "94",
+      "station": {
+        "name": "Hà Nội/Chi cục BVMT, Vietnam",
+        "time": "2026-12-07T14:00:00+09:00"
+      }
+    },
+    {
+      "lat": 21.04975,
+      "lon": 105.74187,
+      "uid": 13251,
+      "aqi": "101",
+      "station": {
+        "name": "Hà Nội/UBND P. Minh Khai, Bắc Từ Liêm, Vietnam",
+        "time": "2026-12-07T14:00:00+09:00"
+      }
+    },
+    {
+      "lat": 21.0215063,
+      "lon": 105.8188748,
+      "uid": 8641,
+      "aqi": "-",
+      "station": {
+        "name": "Hanoi US Embassy, Vietnam (Đại sứ quán Mỹ, Hà Nội)",
+        "time": "2026-12-07T14:00:00+09:00"
+      }
+    },
+    {
+      "lat": 21.0811211,
+      "lon": 105.8180306,
+      "uid": 8688,
+      "aqi": "108",
+      "station": {
+        "name": "United Nations International School of Hanoi, Vietnam (Trường Quốc tế Liên Hợp Quốc Hà Nội)",
+        "time": "2026-12-07T14:00:00+09:00"
+      }
+    },
+    {
+      "lat": 21.0491,
+      "lon": 105.8831,
+      "uid": 1583,
+      "aqi": "13",
+      "station": {
+        "name": "Hanoi, Vietnam (Hà Nội)",
+        "time": "2026-12-07T09:00:00+09:00"
+      }
+    }
+  ]
+}

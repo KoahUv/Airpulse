@@ -1,0 +1,2919 @@
+{
+  "run_at_utc": "2026-12-07T06:45:28Z",
+  "args": {
+    "sources": "['openaq', 'waqi', 'openmeteo']",
+    "days": "540",
+    "radius_km": "30.0",
+    "max_stations": "15",
+    "locations": "None",
+    "min_coverage": "0.85",
+    "max_gap_h": "72",
+    "max_staleness_h": "3.0",
+    "min_interval": "1.1",
+    "dump_raw": "False",
+    "out": "None"
+  },
+  "errors": [],
+  "openmeteo": [
+    {
+      "point": "Hồ Hoàn Kiếm",
+      "lat": 21.0285,
+      "lon": 105.8542,
+      "aq_grid": [
+        21.0,
+        105.899994
+      ],
+      "aq_pm25_hours": 72,
+      "aq_pm25_last_utc": "2026-12-08T23:00",
+      "aq_horizon_h": 40,
+      "aq_vars_missing": [],
+      "wx_grid": [
+        21.05448,
+        105.898476
+      ],
+      "wx_vars_missing": []
+    },
+    {
+      "point": "openaq:4946813 Số 1 đường Giải Phóng - phường Bạch Mai - ĐHBK ",
+      "lat": 21.0052,
+      "lon": 105.8418,
+      "aq_grid": [
+        21.0,
+        105.80002
+      ],
+      "aq_pm25_hours": 72,
+      "aq_pm25_last_utc": "2026-12-08T23:00",
+      "aq_horizon_h": 40,
+      "aq_vars_missing": [],
+      "wx_grid": [
+        20.984182,
+        105.882355
+      ],
+      "wx_vars_missing": []
+    },
+    {
+      "point": "openaq:4946811 556 Nguyễn Văn Cừ",
+      "lat": 21.0491,
+      "lon": 105.8831,
+      "aq_grid": [
+        21.0,
+        105.899994
+      ],
+      "aq_pm25_hours": 72,
+      "aq_pm25_last_utc": "2026-12-08T23:00",
+      "aq_horizon_h": 40,
+      "aq_vars_missing": [],
+      "wx_grid": [
+        21.05448,
+        105.898476
+      ],
+      "wx_vars_missing": []
+    },
+    {
+      "point": "openaq:2161292 Số 46, phố Lưu Quang Vũ",
+      "lat": 21.0152,
+      "lon": 105.7999,
+      "aq_grid": [
+        21.0,
+        105.80002
+      ],
+      "aq_pm25_hours": 72,
+      "aq_pm25_last_utc": "2026-12-08T23:00",
+      "aq_horizon_h": 40,
+      "aq_vars_missing": [],
+      "wx_grid": [
+        20.984182,
+        105.79108
+      ],
+      "wx_vars_missing": []
+    },
+    {
+      "point": "openaq:4946812 Công viên Nhân Chính - Khuất Duy Tiến",
+      "lat": 21.0031,
+      "lon": 105.7947,
+      "aq_grid": [
+        21.0,
+        105.80002
+      ],
+      "aq_pm25_hours": 72,
+      "aq_pm25_last_utc": "2026-12-08T23:00",
+      "aq_horizon_h": 40,
+      "aq_vars_missing": [],
+      "wx_grid": [
+        20.984182,
+        105.79108
+      ],
+      "wx_vars_missing": []
+    },
+    {
+      "point": "openaq:6123215 Dragon",
+      "lat": 20.9933,
+      "lon": 105.9441,
+      "aq_grid": [
+        21.0,
+        105.899994
+      ],
+      "aq_pm25_hours": 72,
+      "aq_pm25_last_utc": "2026-12-08T23:00",
+      "aq_horizon_h": 40,
+      "aq_vars_missing": [],
+      "wx_grid": [
+        20.984182,
+        105.97363
+      ],
+      "wx_vars_missing": []
+    },
+    {
+      "point": "openaq:2161306 Minh Khai - Bắc Từ Liêm",
+      "lat": 21.05,
+      "lon": 105.74,
+      "aq_grid": [
+        21.099998,
+        105.70001
+      ],
+      "aq_pm25_hours": 72,
+      "aq_pm25_last_utc": "2026-12-08T23:00",
+      "aq_horizon_h": 40,
+      "aq_vars_missing": [],
+      "wx_grid": [
+        21.05448,
+        105.71574
+      ],
+      "wx_vars_missing": []
+    },
+    {
+      "point": "waqi:8641 Hanoi US Embassy, Vietnam (Đại sứ quán Mỹ, Hà Nội)",
+      "lat": 21.0215063,
+      "lon": 105.8188748,
+      "aq_grid": [
+        21.0,
+        105.80002
+      ],
+      "aq_pm25_hours": 72,
+      "aq_pm25_last_utc": "2026-12-08T23:00",
+      "aq_horizon_h": 40,
+      "aq_vars_missing": [],
+      "wx_grid": [
+        21.05448,
+        105.807106
+      ],
+      "wx_vars_missing": []
+    },
+    {
+      "point": "waqi:13026 Hà Nội/Chi cục BVMT, Vietnam",
+      "lat": 21.01525,
+      "lon": 105.80013,
+      "aq_grid": [
+        21.0,
+        105.80002
+      ],
+      "aq_pm25_hours": 72,
+      "aq_pm25_last_utc": "2026-12-08T23:00",
+      "aq_horizon_h": 40,
+      "aq_vars_missing": [],
+      "wx_grid": [
+        20.984182,
+        105.79108
+      ],
+      "wx_vars_missing": []
+    }
+  ],
+  "cross_match": [
+    {
+      "openaq": "307169",
+      "waqi": "8641",
+      "km": 1.73
+    },
+    {
+      "openaq": "2161304",
+      "waqi": "8641",
+      "km": 1.92
+    },
+    {
+      "openaq": "2539",
+      "waqi": "8641",
+      "km": 0.03
+    },
+    {
+      "openaq": "7441",
+      "waqi": "8641",
+      "km": 0.05
+    },
+    {
+      "openaq": "4946811",
+      "waqi": "1583",
+      "km": 0.0
+    },
+    {
+      "openaq": "2161316",
+      "waqi": "8641",
+      "km": 0.48
+    },
+    {
+      "openaq": "2161292",
+      "waqi": "13026",
+      "km": 0.02
+    },
+    {
+      "openaq": "4946812",
+      "waqi": "13026",
+      "km": 1.46
+    },
+    {
+      "openaq": "2161306",
+      "waqi": "13251",
+      "km": 0.2
+    }
+  ],
+  "openaq": [
+    {
+      "source": "openaq",
+      "station_id": "2161294",
+      "name": "Cung thiếu nhi",
+      "lat": 21.0284,
+      "lon": 105.8556,
+      "distance_km": 0.1,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2025-02-05T03:00:00Z",
+      "staleness_h": 16083.8,
+      "pm25_sensor_id": 7772104,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161300",
+      "name": "Hoàn Kiếm",
+      "lat": 21.0263,
+      "lon": 105.8515,
+      "distance_km": 0.4,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-01-31T23:00:00Z",
+      "staleness_h": 24967.8,
+      "pm25_sensor_id": 7771988,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161298",
+      "name": "Đông Kinh Nghĩa Thục",
+      "lat": 21.032,
+      "lon": 105.8515,
+      "distance_km": 0.5,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-04-15T09:00:00Z",
+      "staleness_h": 23181.8,
+      "pm25_sensor_id": 7772025,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161296",
+      "name": "Đào Duy Từ",
+      "lat": 21.0354,
+      "lon": 105.8529,
+      "distance_km": 0.8,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-15T07:00:00Z",
+      "last_seen_utc": "2025-06-10T03:00:00Z",
+      "staleness_h": 13083.8,
+      "pm25_sensor_id": 7772040,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "6552327",
+      "name": "Dragon",
+      "lat": 21.01809,
+      "lon": 105.84981,
+      "distance_km": 1.2,
+      "owner": "srgillo",
+      "provider": "AirGradient",
+      "is_monitor": false,
+      "pollutants": [
+        "pm1",
+        "pm25",
+        "relativehumidity",
+        "temperature",
+        "um003"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": null,
+      "last_seen_utc": null,
+      "staleness_h": null,
+      "pm25_sensor_id": 17770889,
+      "n_hours": 0,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": null,
+        "monitor": false
+      },
+      "notes": [
+        "không có giờ nào có dữ liệu trong cửa sổ"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161299",
+      "name": "Hàng Đậu",
+      "lat": 21.0399,
+      "lon": 105.8473,
+      "distance_km": 1.5,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T07:00:00Z",
+      "last_seen_utc": "2024-11-26T18:00:00Z",
+      "staleness_h": 17772.8,
+      "pm25_sensor_id": 7771996,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "307169",
+      "name": "nồng độ pm",
+      "lat": 21.027764483,
+      "lon": 105.834159739,
+      "distance_km": 2.1,
+      "owner": "Unknown Community Organization",
+      "provider": "HabitatMap",
+      "is_monitor": false,
+      "pollutants": [
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": null,
+      "last_seen_utc": null,
+      "staleness_h": null,
+      "pm25_sensor_id": 1742521,
+      "n_hours": 0,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": null,
+        "monitor": false
+      },
+      "notes": [
+        "không có giờ nào có dữ liệu trong cửa sổ"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161295",
+      "name": "Đầm Trấu",
+      "lat": 21.0119,
+      "lon": 105.8644,
+      "distance_km": 2.1,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-01-30T08:00:00Z",
+      "staleness_h": 25006.8,
+      "pm25_sensor_id": 7771992,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161304",
+      "name": "Lê Trực",
+      "lat": 21.0327,
+      "lon": 105.8329,
+      "distance_km": 2.3,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-01-31T00:00:00Z",
+      "staleness_h": 24990.8,
+      "pm25_sensor_id": 7772096,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "4946813",
+      "name": "Số 1 đường Giải Phóng - phường Bạch Mai - ĐHBK ",
+      "lat": 21.0052,
+      "lon": 105.8418,
+      "distance_km": 2.9,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "o3",
+        "pm10",
+        "pm25",
+        "so2"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2025-07-03T15:40:00Z",
+      "last_seen_utc": "2026-11-19T00:15:00Z",
+      "staleness_h": 438.5,
+      "pm25_sensor_id": 13502154,
+      "n_hours": 11187,
+      "eff_start_utc": "2025-07-03T15:00:00Z",
+      "coverage": 0.894,
+      "coverage_active": 0.926,
+      "coverage_window": 0.863,
+      "max_gap_h": 136,
+      "missing_internal_h": 895,
+      "tail_gap_h": 437,
+      "top_gaps": [
+        {
+          "from_utc": "2025-12-25T17:00:00Z",
+          "to_utc": "2025-12-31T09:00:00Z",
+          "hours": 136
+        },
+        {
+          "from_utc": "2026-06-25T14:00:00Z",
+          "to_utc": "2026-06-29T04:00:00Z",
+          "hours": 86
+        },
+        {
+          "from_utc": "2025-08-25T18:00:00Z",
+          "to_utc": "2025-08-28T09:00:00Z",
+          "hours": 63
+        },
+        {
+          "from_utc": "2026-07-29T11:00:00Z",
+          "to_utc": "2026-07-31T08:00:00Z",
+          "hours": 45
+        },
+        {
+          "from_utc": "2026-08-29T17:00:00Z",
+          "to_utc": "2026-08-31T13:00:00Z",
+          "hours": 44
+        }
+      ],
+      "monthly": [
+        {
+          "month": "2025-07",
+          "expected": 681,
+          "observed": 661,
+          "coverage": 0.971
+        },
+        {
+          "month": "2025-08",
+          "expected": 744,
+          "observed": 628,
+          "coverage": 0.844
+        },
+        {
+          "month": "2025-09",
+          "expected": 720,
+          "observed": 653,
+          "coverage": 0.907
+        },
+        {
+          "month": "2025-10",
+          "expected": 744,
+          "observed": 736,
+          "coverage": 0.989
+        },
+        {
+          "month": "2025-11",
+          "expected": 720,
+          "observed": 648,
+          "coverage": 0.9
+        },
+        {
+          "month": "2025-12",
+          "expected": 744,
+          "observed": 594,
+          "coverage": 0.798
+        },
+        {
+          "month": "2026-01",
+          "expected": 744,
+          "observed": 713,
+          "coverage": 0.958
+        },
+        {
+          "month": "2026-02",
+          "expected": 672,
+          "observed": 667,
+          "coverage": 0.993
+        },
+        {
+          "month": "2026-03",
+          "expected": 744,
+          "observed": 744,
+          "coverage": 1.0
+        },
+        {
+          "month": "2026-04",
+          "expected": 720,
+          "observed": 709,
+          "coverage": 0.985
+        },
+        {
+          "month": "2026-05",
+          "expected": 744,
+          "observed": 724,
+          "coverage": 0.973
+        },
+        {
+          "month": "2026-06",
+          "expected": 720,
+          "observed": 603,
+          "coverage": 0.838
+        },
+        {
+          "month": "2026-07",
+          "expected": 744,
+          "observed": 663,
+          "coverage": 0.891
+        },
+        {
+          "month": "2026-08",
+          "expected": 744,
+          "observed": 653,
+          "coverage": 0.878
+        },
+        {
+          "month": "2026-09",
+          "expected": 720,
+          "observed": 691,
+          "coverage": 0.96
+        },
+        {
+          "month": "2026-10",
+          "expected": 744,
+          "observed": 723,
+          "coverage": 0.972
+        },
+        {
+          "month": "2026-11",
+          "expected": 720,
+          "observed": 377,
+          "coverage": 0.524
+        },
+        {
+          "month": "2026-12",
+          "expected": 150,
+          "observed": 0,
+          "coverage": 0.0
+        }
+      ],
+      "checks": {
+        "coverage": true,
+        "max_gap": false,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": []
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161303",
+      "name": "Kim Liên",
+      "lat": 21.0074,
+      "lon": 105.8358,
+      "distance_km": 3.0,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-03-22T06:00:00Z",
+      "staleness_h": 23760.8,
+      "pm25_sensor_id": 7772038,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2539",
+      "name": "US Diplomatic Post: Hanoi",
+      "lat": 21.02177,
+      "lon": 105.819002,
+      "distance_km": 3.7,
+      "owner": "Unknown Governmental Organization",
+      "provider": "StateAir Hanoi",
+      "is_monitor": true,
+      "pollutants": [
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2016-01-30T01:00:00Z",
+      "last_seen_utc": "2016-11-09T16:00:00Z",
+      "staleness_h": 88310.8,
+      "pm25_sensor_id": 5049,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "7441",
+      "name": "Hanoi",
+      "lat": 21.021939,
+      "lon": 105.818806,
+      "distance_km": 3.7,
+      "owner": "Unknown Governmental Organization",
+      "provider": "AirNow",
+      "is_monitor": true,
+      "pollutants": [
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2016-11-09T18:00:00Z",
+      "last_seen_utc": "2025-04-09T15:00:00Z",
+      "staleness_h": 14559.8,
+      "pm25_sensor_id": 21632,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "4946811",
+      "name": "556 Nguyễn Văn Cừ",
+      "lat": 21.0491,
+      "lon": 105.8831,
+      "distance_km": 3.8,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "o3",
+        "pm10",
+        "pm25",
+        "so2"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2025-07-03T15:40:00Z",
+      "last_seen_utc": "2026-07-15T10:05:00Z",
+      "staleness_h": 3476.7,
+      "pm25_sensor_id": 13502150,
+      "n_hours": 7829,
+      "eff_start_utc": "2025-07-03T15:00:00Z",
+      "coverage": 0.625,
+      "coverage_active": 0.866,
+      "coverage_window": 0.604,
+      "max_gap_h": 625,
+      "missing_internal_h": 1215,
+      "tail_gap_h": 3475,
+      "top_gaps": [
+        {
+          "from_utc": "2026-06-19T09:00:00Z",
+          "to_utc": "2026-07-15T10:00:00Z",
+          "hours": 625
+        },
+        {
+          "from_utc": "2025-12-14T03:00:00Z",
+          "to_utc": "2025-12-16T07:00:00Z",
+          "hours": 52
+        },
+        {
+          "from_utc": "2025-11-30T00:00:00Z",
+          "to_utc": "2025-12-01T06:00:00Z",
+          "hours": 30
+        },
+        {
+          "from_utc": "2025-09-30T02:00:00Z",
+          "to_utc": "2025-10-01T02:00:00Z",
+          "hours": 24
+        },
+        {
+          "from_utc": "2025-08-18T18:00:00Z",
+          "to_utc": "2025-08-19T16:00:00Z",
+          "hours": 22
+        }
+      ],
+      "monthly": [
+        {
+          "month": "2025-07",
+          "expected": 681,
+          "observed": 654,
+          "coverage": 0.96
+        },
+        {
+          "month": "2025-08",
+          "expected": 744,
+          "observed": 695,
+          "coverage": 0.934
+        },
+        {
+          "month": "2025-09",
+          "expected": 720,
+          "observed": 673,
+          "coverage": 0.935
+        },
+        {
+          "month": "2025-10",
+          "expected": 744,
+          "observed": 722,
+          "coverage": 0.97
+        },
+        {
+          "month": "2025-11",
+          "expected": 720,
+          "observed": 661,
+          "coverage": 0.918
+        },
+        {
+          "month": "2025-12",
+          "expected": 744,
+          "observed": 634,
+          "coverage": 0.852
+        },
+        {
+          "month": "2026-01",
+          "expected": 744,
+          "observed": 708,
+          "coverage": 0.952
+        },
+        {
+          "month": "2026-02",
+          "expected": 672,
+          "observed": 659,
+          "coverage": 0.981
+        },
+        {
+          "month": "2026-03",
+          "expected": 744,
+          "observed": 738,
+          "coverage": 0.992
+        },
+        {
+          "month": "2026-04",
+          "expected": 720,
+          "observed": 708,
+          "coverage": 0.983
+        },
+        {
+          "month": "2026-05",
+          "expected": 744,
+          "observed": 662,
+          "coverage": 0.89
+        },
+        {
+          "month": "2026-06",
+          "expected": 720,
+          "observed": 314,
+          "coverage": 0.436
+        },
+        {
+          "month": "2026-07",
+          "expected": 744,
+          "observed": 1,
+          "coverage": 0.001
+        },
+        {
+          "month": "2026-08",
+          "expected": 744,
+          "observed": 0,
+          "coverage": 0.0
+        },
+        {
+          "month": "2026-09",
+          "expected": 720,
+          "observed": 0,
+          "coverage": 0.0
+        },
+        {
+          "month": "2026-10",
+          "expected": 744,
+          "observed": 0,
+          "coverage": 0.0
+        },
+        {
+          "month": "2026-11",
+          "expected": 720,
+          "observed": 0,
+          "coverage": 0.0
+        },
+        {
+          "month": "2026-12",
+          "expected": 150,
+          "observed": 0,
+          "coverage": 0.0
+        }
+      ],
+      "checks": {
+        "coverage": false,
+        "max_gap": false,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": []
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161316",
+      "name": "Thành Công",
+      "lat": 21.0197,
+      "lon": 105.8147,
+      "distance_km": 4.2,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-02-27T00:00:00Z",
+      "staleness_h": 24342.8,
+      "pm25_sensor_id": 7772020,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161313",
+      "name": "Tân Mai",
+      "lat": 20.9883,
+      "lon": 105.8549,
+      "distance_km": 4.5,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-03-01T04:00:00Z",
+      "staleness_h": 24266.8,
+      "pm25_sensor_id": 7772003,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161318",
+      "name": "Tứ Liên",
+      "lat": 21.0639,
+      "lon": 105.8338,
+      "distance_km": 4.5,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-03-22T04:00:00Z",
+      "staleness_h": 23762.8,
+      "pm25_sensor_id": 7772036,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161301",
+      "name": "Khương Trung",
+      "lat": 20.9949,
+      "lon": 105.8167,
+      "distance_km": 5.4,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-12-11T15:00:00Z",
+      "staleness_h": 17415.8,
+      "pm25_sensor_id": 7772073,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161292",
+      "name": "Số 46, phố Lưu Quang Vũ",
+      "lat": 21.0152,
+      "lon": 105.7999,
+      "distance_km": 5.8,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "o3",
+        "pm10",
+        "pm25",
+        "so2"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T16:00:00Z",
+      "last_seen_utc": "2026-12-07T05:00:00Z",
+      "staleness_h": 1.8,
+      "pm25_sensor_id": 7772032,
+      "n_hours": 6903,
+      "eff_start_utc": "2025-06-15T06:00:00Z",
+      "coverage": 0.533,
+      "coverage_active": 0.533,
+      "coverage_window": 0.533,
+      "max_gap_h": 859,
+      "missing_internal_h": 6056,
+      "tail_gap_h": 1,
+      "top_gaps": [
+        {
+          "from_utc": "2025-11-21T13:00:00Z",
+          "to_utc": "2025-12-27T08:00:00Z",
+          "hours": 859
+        },
+        {
+          "from_utc": "2025-12-28T03:00:00Z",
+          "to_utc": "2026-01-13T08:00:00Z",
+          "hours": 389
+        },
+        {
+          "from_utc": "2026-04-24T01:00:00Z",
+          "to_utc": "2026-05-03T20:00:00Z",
+          "hours": 235
+        },
+        {
+          "from_utc": "2025-07-28T19:00:00Z",
+          "to_utc": "2025-08-04T04:00:00Z",
+          "hours": 153
+        },
+        {
+          "from_utc": "2026-08-12T01:00:00Z",
+          "to_utc": "2026-08-18T05:00:00Z",
+          "hours": 148
+        }
+      ],
+      "monthly": [
+        {
+          "month": "2025-06",
+          "expected": 378,
+          "observed": 318,
+          "coverage": 0.841
+        },
+        {
+          "month": "2025-07",
+          "expected": 744,
+          "observed": 647,
+          "coverage": 0.87
+        },
+        {
+          "month": "2025-08",
+          "expected": 744,
+          "observed": 659,
+          "coverage": 0.886
+        },
+        {
+          "month": "2025-09",
+          "expected": 720,
+          "observed": 712,
+          "coverage": 0.989
+        },
+        {
+          "month": "2025-10",
+          "expected": 744,
+          "observed": 744,
+          "coverage": 1.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 720,
+          "observed": 493,
+          "coverage": 0.685
+        },
+        {
+          "month": "2025-12",
+          "expected": 744,
+          "observed": 19,
+          "coverage": 0.026
+        },
+        {
+          "month": "2026-01",
+          "expected": 744,
+          "observed": 220,
+          "coverage": 0.296
+        },
+        {
+          "month": "2026-02",
+          "expected": 672,
+          "observed": 425,
+          "coverage": 0.632
+        },
+        {
+          "month": "2026-03",
+          "expected": 744,
+          "observed": 447,
+          "coverage": 0.601
+        },
+        {
+          "month": "2026-04",
+          "expected": 720,
+          "observed": 304,
+          "coverage": 0.422
+        },
+        {
+          "month": "2026-05",
+          "expected": 744,
+          "observed": 361,
+          "coverage": 0.485
+        },
+        {
+          "month": "2026-06",
+          "expected": 720,
+          "observed": 297,
+          "coverage": 0.412
+        },
+        {
+          "month": "2026-07",
+          "expected": 744,
+          "observed": 299,
+          "coverage": 0.402
+        },
+        {
+          "month": "2026-08",
+          "expected": 744,
+          "observed": 157,
+          "coverage": 0.211
+        },
+        {
+          "month": "2026-09",
+          "expected": 720,
+          "observed": 168,
+          "coverage": 0.233
+        },
+        {
+          "month": "2026-10",
+          "expected": 744,
+          "observed": 144,
+          "coverage": 0.194
+        },
+        {
+          "month": "2026-11",
+          "expected": 720,
+          "observed": 381,
+          "coverage": 0.529
+        },
+        {
+          "month": "2026-12",
+          "expected": 150,
+          "observed": 108,
+          "coverage": 0.72
+        }
+      ],
+      "checks": {
+        "coverage": false,
+        "max_gap": false,
+        "fresh": true,
+        "monitor": true
+      },
+      "notes": []
+    },
+    {
+      "source": "openaq",
+      "station_id": "18",
+      "name": "SPARTAN - Vietnam Acad. Sci.",
+      "lat": 21.048,
+      "lon": 105.8,
+      "distance_km": 6.0,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Spartan",
+      "is_monitor": true,
+      "pollutants": [
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": null,
+      "last_seen_utc": null,
+      "staleness_h": null,
+      "pm25_sensor_id": 37,
+      "n_hours": 0,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": null,
+        "monitor": true
+      },
+      "notes": [
+        "không có giờ nào có dữ liệu trong cửa sổ"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "1285357",
+      "name": "SPARTAN - Vietnam Acad. Sci.",
+      "lat": 21.0478,
+      "lon": 105.8,
+      "distance_km": 6.0,
+      "owner": "Unknown Governmental Organization",
+      "provider": "SPARTAN Network",
+      "is_monitor": true,
+      "pollutants": [
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2019-11-28T03:00:00Z",
+      "last_seen_utc": "2020-06-23T14:00:00Z",
+      "staleness_h": 56584.8,
+      "pm25_sensor_id": 6566240,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161314",
+      "name": "Tây Hồ Tây",
+      "lat": 21.0563,
+      "lon": 105.7974,
+      "distance_km": 6.7,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-03-22T09:00:00Z",
+      "staleness_h": 23757.8,
+      "pm25_sensor_id": 7771972,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "4946812",
+      "name": "Công viên Nhân Chính - Khuất Duy Tiến",
+      "lat": 21.0031,
+      "lon": 105.7947,
+      "distance_km": 6.8,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "o3",
+        "pm10",
+        "pm25",
+        "so2"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2025-07-03T15:40:00Z",
+      "last_seen_utc": "2026-12-07T06:20:00Z",
+      "staleness_h": 0.4,
+      "pm25_sensor_id": 13502151,
+      "n_hours": 12087,
+      "eff_start_utc": "2025-07-03T15:00:00Z",
+      "coverage": 0.965,
+      "coverage_active": 0.965,
+      "coverage_window": 0.933,
+      "max_gap_h": 86,
+      "missing_internal_h": 432,
+      "tail_gap_h": 0,
+      "top_gaps": [
+        {
+          "from_utc": "2026-06-25T14:00:00Z",
+          "to_utc": "2026-06-29T04:00:00Z",
+          "hours": 86
+        },
+        {
+          "from_utc": "2026-07-29T11:00:00Z",
+          "to_utc": "2026-07-31T08:00:00Z",
+          "hours": 45
+        },
+        {
+          "from_utc": "2025-11-30T00:00:00Z",
+          "to_utc": "2025-12-01T06:00:00Z",
+          "hours": 30
+        },
+        {
+          "from_utc": "2025-09-30T02:00:00Z",
+          "to_utc": "2025-10-01T02:00:00Z",
+          "hours": 24
+        },
+        {
+          "from_utc": "2026-01-28T11:00:00Z",
+          "to_utc": "2026-01-29T02:00:00Z",
+          "hours": 15
+        }
+      ],
+      "monthly": [
+        {
+          "month": "2025-07",
+          "expected": 681,
+          "observed": 673,
+          "coverage": 0.988
+        },
+        {
+          "month": "2025-08",
+          "expected": 744,
+          "observed": 738,
+          "coverage": 0.992
+        },
+        {
+          "month": "2025-09",
+          "expected": 720,
+          "observed": 690,
+          "coverage": 0.958
+        },
+        {
+          "month": "2025-10",
+          "expected": 744,
+          "observed": 732,
+          "coverage": 0.984
+        },
+        {
+          "month": "2025-11",
+          "expected": 720,
+          "observed": 674,
+          "coverage": 0.936
+        },
+        {
+          "month": "2025-12",
+          "expected": 744,
+          "observed": 734,
+          "coverage": 0.987
+        },
+        {
+          "month": "2026-01",
+          "expected": 744,
+          "observed": 721,
+          "coverage": 0.969
+        },
+        {
+          "month": "2026-02",
+          "expected": 672,
+          "observed": 672,
+          "coverage": 1.0
+        },
+        {
+          "month": "2026-03",
+          "expected": 744,
+          "observed": 731,
+          "coverage": 0.983
+        },
+        {
+          "month": "2026-04",
+          "expected": 720,
+          "observed": 716,
+          "coverage": 0.994
+        },
+        {
+          "month": "2026-05",
+          "expected": 744,
+          "observed": 728,
+          "coverage": 0.978
+        },
+        {
+          "month": "2026-06",
+          "expected": 720,
+          "observed": 519,
+          "coverage": 0.721
+        },
+        {
+          "month": "2026-07",
+          "expected": 744,
+          "observed": 684,
+          "coverage": 0.919
+        },
+        {
+          "month": "2026-08",
+          "expected": 744,
+          "observed": 743,
+          "coverage": 0.999
+        },
+        {
+          "month": "2026-09",
+          "expected": 720,
+          "observed": 720,
+          "coverage": 1.0
+        },
+        {
+          "month": "2026-10",
+          "expected": 744,
+          "observed": 744,
+          "coverage": 1.0
+        },
+        {
+          "month": "2026-11",
+          "expected": 720,
+          "observed": 718,
+          "coverage": 0.997
+        },
+        {
+          "month": "2026-12",
+          "expected": 150,
+          "observed": 150,
+          "coverage": 1.0
+        }
+      ],
+      "checks": {
+        "coverage": true,
+        "max_gap": false,
+        "fresh": true,
+        "monitor": true
+      },
+      "notes": []
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161308",
+      "name": "Phạm Văn Đồng",
+      "lat": 21.05,
+      "lon": 105.782,
+      "distance_km": 7.9,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-22T07:00:00Z",
+      "last_seen_utc": "2024-01-22T08:00:00Z",
+      "staleness_h": 25198.8,
+      "pm25_sensor_id": 7772088,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161307",
+      "name": "Mỹ Đình",
+      "lat": 21.0269,
+      "lon": 105.7731,
+      "distance_km": 8.4,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-28T22:00:00Z",
+      "last_seen_utc": "2024-01-30T04:00:00Z",
+      "staleness_h": 25010.8,
+      "pm25_sensor_id": 7771998,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161309",
+      "name": "Pháp Vân",
+      "lat": 20.9481,
+      "lon": 105.8493,
+      "distance_km": 9.0,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2025-02-05T04:00:00Z",
+      "staleness_h": 16082.8,
+      "pm25_sensor_id": 7772016,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161291",
+      "name": "Cầu Diễn",
+      "lat": 21.0398,
+      "lon": 105.7652,
+      "distance_km": 9.3,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-22T01:00:00Z",
+      "last_seen_utc": "2024-12-11T14:00:00Z",
+      "staleness_h": 17416.8,
+      "pm25_sensor_id": 7772023,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161321",
+      "name": "Văn Quán",
+      "lat": 20.972,
+      "lon": 105.7856,
+      "distance_km": 9.5,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-04-05T00:00:00Z",
+      "staleness_h": 23430.8,
+      "pm25_sensor_id": 7772099,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "6123215",
+      "name": "Dragon",
+      "lat": 20.9933,
+      "lon": 105.9441,
+      "distance_km": 10.1,
+      "owner": "srgillo",
+      "provider": "AirGradient",
+      "is_monitor": false,
+      "pollutants": [
+        "pm1",
+        "pm25",
+        "relativehumidity",
+        "temperature",
+        "um003"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2025-11-08T06:00:00Z",
+      "last_seen_utc": "2026-12-07T06:00:00Z",
+      "staleness_h": 0.8,
+      "pm25_sensor_id": 14581375,
+      "n_hours": 9201,
+      "eff_start_utc": "2025-11-08T05:00:00Z",
+      "coverage": 0.973,
+      "coverage_active": 0.973,
+      "coverage_window": 0.71,
+      "max_gap_h": 119,
+      "missing_internal_h": 255,
+      "tail_gap_h": 1,
+      "top_gaps": [
+        {
+          "from_utc": "2026-07-01T01:00:00Z",
+          "to_utc": "2026-07-06T00:00:00Z",
+          "hours": 119
+        },
+        {
+          "from_utc": "2026-10-25T01:00:00Z",
+          "to_utc": "2026-10-26T11:00:00Z",
+          "hours": 34
+        },
+        {
+          "from_utc": "2026-01-18T15:00:00Z",
+          "to_utc": "2026-01-19T02:00:00Z",
+          "hours": 11
+        },
+        {
+          "from_utc": "2025-11-30T11:00:00Z",
+          "to_utc": "2025-11-30T20:00:00Z",
+          "hours": 9
+        },
+        {
+          "from_utc": "2025-11-14T05:00:00Z",
+          "to_utc": "2025-11-14T13:00:00Z",
+          "hours": 8
+        }
+      ],
+      "monthly": [
+        {
+          "month": "2025-11",
+          "expected": 547,
+          "observed": 511,
+          "coverage": 0.934
+        },
+        {
+          "month": "2025-12",
+          "expected": 744,
+          "observed": 707,
+          "coverage": 0.95
+        },
+        {
+          "month": "2026-01",
+          "expected": 744,
+          "observed": 732,
+          "coverage": 0.984
+        },
+        {
+          "month": "2026-02",
+          "expected": 672,
+          "observed": 672,
+          "coverage": 1.0
+        },
+        {
+          "month": "2026-03",
+          "expected": 744,
+          "observed": 744,
+          "coverage": 1.0
+        },
+        {
+          "month": "2026-04",
+          "expected": 720,
+          "observed": 716,
+          "coverage": 0.994
+        },
+        {
+          "month": "2026-05",
+          "expected": 744,
+          "observed": 738,
+          "coverage": 0.992
+        },
+        {
+          "month": "2026-06",
+          "expected": 720,
+          "observed": 720,
+          "coverage": 1.0
+        },
+        {
+          "month": "2026-07",
+          "expected": 744,
+          "observed": 625,
+          "coverage": 0.84
+        },
+        {
+          "month": "2026-08",
+          "expected": 744,
+          "observed": 740,
+          "coverage": 0.995
+        },
+        {
+          "month": "2026-09",
+          "expected": 720,
+          "observed": 720,
+          "coverage": 1.0
+        },
+        {
+          "month": "2026-10",
+          "expected": 744,
+          "observed": 709,
+          "coverage": 0.953
+        },
+        {
+          "month": "2026-11",
+          "expected": 720,
+          "observed": 718,
+          "coverage": 0.997
+        },
+        {
+          "month": "2026-12",
+          "expected": 150,
+          "observed": 149,
+          "coverage": 0.993
+        }
+      ],
+      "checks": {
+        "coverage": true,
+        "max_gap": false,
+        "fresh": true,
+        "monitor": false
+      },
+      "notes": []
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161315",
+      "name": "Tây Mỗ",
+      "lat": 21.0058,
+      "lon": 105.7485,
+      "distance_km": 11.3,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-02-07T00:00:00Z",
+      "staleness_h": 24822.8,
+      "pm25_sensor_id": 7772004,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161306",
+      "name": "Minh Khai - Bắc Từ Liêm",
+      "lat": 21.05,
+      "lon": 105.74,
+      "distance_km": 12.1,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "o3",
+        "pm10",
+        "pm25",
+        "so2"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T16:00:00Z",
+      "last_seen_utc": "2026-12-07T05:00:00Z",
+      "staleness_h": 1.8,
+      "pm25_sensor_id": 7772087,
+      "n_hours": 2247,
+      "eff_start_utc": "2025-06-15T06:00:00Z",
+      "coverage": 0.173,
+      "coverage_active": 0.173,
+      "coverage_window": 0.173,
+      "max_gap_h": 3849,
+      "missing_internal_h": 10712,
+      "tail_gap_h": 1,
+      "top_gaps": [
+        {
+          "from_utc": "2025-08-18T07:00:00Z",
+          "to_utc": "2026-01-25T16:00:00Z",
+          "hours": 3849
+        },
+        {
+          "from_utc": "2025-06-15T06:00:00Z",
+          "to_utc": "2025-08-07T04:00:00Z",
+          "hours": 1270
+        },
+        {
+          "from_utc": "2026-02-27T07:00:00Z",
+          "to_utc": "2026-03-17T19:00:00Z",
+          "hours": 444
+        },
+        {
+          "from_utc": "2026-04-24T01:00:00Z",
+          "to_utc": "2026-05-06T13:00:00Z",
+          "hours": 300
+        },
+        {
+          "from_utc": "2026-02-03T03:00:00Z",
+          "to_utc": "2026-02-15T13:00:00Z",
+          "hours": 298
+        }
+      ],
+      "monthly": [
+        {
+          "month": "2025-06",
+          "expected": 378,
+          "observed": 0,
+          "coverage": 0.0
+        },
+        {
+          "month": "2025-07",
+          "expected": 744,
+          "observed": 0,
+          "coverage": 0.0
+        },
+        {
+          "month": "2025-08",
+          "expected": 744,
+          "observed": 135,
+          "coverage": 0.181
+        },
+        {
+          "month": "2025-09",
+          "expected": 720,
+          "observed": 0,
+          "coverage": 0.0
+        },
+        {
+          "month": "2025-10",
+          "expected": 744,
+          "observed": 0,
+          "coverage": 0.0
+        },
+        {
+          "month": "2025-11",
+          "expected": 720,
+          "observed": 0,
+          "coverage": 0.0
+        },
+        {
+          "month": "2025-12",
+          "expected": 744,
+          "observed": 0,
+          "coverage": 0.0
+        },
+        {
+          "month": "2026-01",
+          "expected": 744,
+          "observed": 12,
+          "coverage": 0.016
+        },
+        {
+          "month": "2026-02",
+          "expected": 672,
+          "observed": 205,
+          "coverage": 0.305
+        },
+        {
+          "month": "2026-03",
+          "expected": 744,
+          "observed": 122,
+          "coverage": 0.164
+        },
+        {
+          "month": "2026-04",
+          "expected": 720,
+          "observed": 178,
+          "coverage": 0.247
+        },
+        {
+          "month": "2026-05",
+          "expected": 744,
+          "observed": 209,
+          "coverage": 0.281
+        },
+        {
+          "month": "2026-06",
+          "expected": 720,
+          "observed": 203,
+          "coverage": 0.282
+        },
+        {
+          "month": "2026-07",
+          "expected": 744,
+          "observed": 199,
+          "coverage": 0.267
+        },
+        {
+          "month": "2026-08",
+          "expected": 744,
+          "observed": 133,
+          "coverage": 0.179
+        },
+        {
+          "month": "2026-09",
+          "expected": 720,
+          "observed": 156,
+          "coverage": 0.217
+        },
+        {
+          "month": "2026-10",
+          "expected": 744,
+          "observed": 155,
+          "coverage": 0.208
+        },
+        {
+          "month": "2026-11",
+          "expected": 720,
+          "observed": 404,
+          "coverage": 0.561
+        },
+        {
+          "month": "2026-12",
+          "expected": 150,
+          "observed": 136,
+          "coverage": 0.907
+        }
+      ],
+      "checks": {
+        "coverage": false,
+        "max_gap": false,
+        "fresh": true,
+        "monitor": true
+      },
+      "notes": []
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161322",
+      "name": "Võng La",
+      "lat": 21.1105,
+      "lon": 105.7605,
+      "distance_km": 13.3,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-15T07:00:00Z",
+      "last_seen_utc": "2024-01-15T09:00:00Z",
+      "staleness_h": 25365.8,
+      "pm25_sensor_id": 7772079,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161290",
+      "name": "An Khánh",
+      "lat": 21.0024,
+      "lon": 105.7181,
+      "distance_km": 14.4,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2025-06-10T03:00:00Z",
+      "staleness_h": 13083.8,
+      "pm25_sensor_id": 7772012,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161320",
+      "name": "Vân Hà",
+      "lat": 21.1476,
+      "lon": 105.9159,
+      "distance_km": 14.7,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T15:00:00Z",
+      "last_seen_utc": "2025-06-10T03:00:00Z",
+      "staleness_h": 13083.8,
+      "pm25_sensor_id": 7772059,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161293",
+      "name": "Chúc Sơn",
+      "lat": 20.92,
+      "lon": 105.7123,
+      "distance_km": 19.0,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-09T21:00:00Z",
+      "last_seen_utc": "2025-02-05T08:00:00Z",
+      "staleness_h": 16078.8,
+      "pm25_sensor_id": 7772046,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161302",
+      "name": "Kim Bài",
+      "lat": 20.858,
+      "lon": 105.7656,
+      "distance_km": 21.1,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-12-08T15:00:00Z",
+      "staleness_h": 17487.8,
+      "pm25_sensor_id": 7771977,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161311",
+      "name": "Sài Sơn",
+      "lat": 21.0167,
+      "lon": 105.6478,
+      "distance_km": 21.5,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-23T22:00:00Z",
+      "last_seen_utc": "2025-02-05T08:00:00Z",
+      "staleness_h": 16078.8,
+      "pm25_sensor_id": 7772076,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161317",
+      "name": "Thanh Xuân - Sóc Sơn",
+      "lat": 21.2287,
+      "lon": 105.7583,
+      "distance_km": 24.4,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-09-09T17:00:00Z",
+      "staleness_h": 19645.8,
+      "pm25_sensor_id": 7772068,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161312",
+      "name": "Sóc Sơn",
+      "lat": 21.2575,
+      "lon": 105.8514,
+      "distance_km": 25.5,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T15:00:00Z",
+      "last_seen_utc": "2025-03-19T09:00:00Z",
+      "staleness_h": 15069.8,
+      "pm25_sensor_id": 7772037,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161310",
+      "name": "Quảng Phú Cầu",
+      "lat": 20.7793,
+      "lon": 105.7851,
+      "distance_km": 28.6,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-29T06:00:00Z",
+      "last_seen_utc": "2024-12-07T13:00:00Z",
+      "staleness_h": 17513.8,
+      "pm25_sensor_id": 7772109,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    },
+    {
+      "source": "openaq",
+      "station_id": "2161305",
+      "name": "Liên Quan",
+      "lat": 21.056,
+      "lon": 105.578,
+      "distance_km": 28.8,
+      "owner": "Unknown Governmental Organization",
+      "provider": "Hanoi Air Quality Monitoring Network",
+      "is_monitor": true,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25"
+      ],
+      "weather_vars": [],
+      "first_seen_utc": "2024-01-23T22:00:00Z",
+      "last_seen_utc": "2025-02-05T06:00:00Z",
+      "staleness_h": 16080.8,
+      "pm25_sensor_id": 7772053,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": true
+      },
+      "notes": [
+        "ngừng cập nhật trước cửa sổ 540 ngày"
+      ]
+    }
+  ],
+  "waqi": [
+    {
+      "source": "waqi",
+      "station_id": "8641",
+      "name": "Hanoi US Embassy, Vietnam (Đại sứ quán Mỹ, Hà Nội)",
+      "lat": 21.0215063,
+      "lon": 105.8188748,
+      "distance_km": 3.7,
+      "owner": "Vietnam Center For Environmental Monitoring Portal (cổng thông tin quan trắc môi trường); World Air Quality Index Project",
+      "provider": "WAQI",
+      "is_monitor": null,
+      "pollutants": [
+        "o3",
+        "so2"
+      ],
+      "weather_vars": [
+        "dew",
+        "h",
+        "p",
+        "t",
+        "w"
+      ],
+      "first_seen_utc": null,
+      "last_seen_utc": "2026-12-07T05:00:00Z",
+      "staleness_h": 1.8,
+      "pm25_sensor_id": null,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": true,
+        "monitor": null
+      },
+      "notes": [
+        "không có PM2.5"
+      ]
+    },
+    {
+      "source": "waqi",
+      "station_id": "1583",
+      "name": "Hanoi, Vietnam (Hà Nội)",
+      "lat": 21.0491,
+      "lon": 105.8831,
+      "distance_km": 3.8,
+      "owner": "Vietnam Center For Environmental Monitoring Portal (cổng thông tin quan trắc môi trường); World Air Quality Index Project",
+      "provider": "WAQI",
+      "is_monitor": null,
+      "pollutants": [
+        "o3",
+        "pm10",
+        "pm25",
+        "so2"
+      ],
+      "weather_vars": [
+        "dew",
+        "h",
+        "p",
+        "t",
+        "w"
+      ],
+      "first_seen_utc": null,
+      "last_seen_utc": "2026-12-07T00:00:00Z",
+      "staleness_h": 6.8,
+      "pm25_sensor_id": null,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": false,
+        "monitor": null
+      },
+      "notes": []
+    },
+    {
+      "source": "waqi",
+      "station_id": "13026",
+      "name": "Hà Nội/Chi cục BVMT, Vietnam",
+      "lat": 21.01525,
+      "lon": 105.80013,
+      "distance_km": 5.8,
+      "owner": "Cổng thông tin quan trắc môi trường thủ đô Hà Nội; World Air Quality Index Project",
+      "provider": "WAQI",
+      "is_monitor": null,
+      "pollutants": [
+        "co",
+        "no2",
+        "pm10",
+        "pm25",
+        "so2"
+      ],
+      "weather_vars": [
+        "dew",
+        "h",
+        "p",
+        "t",
+        "w"
+      ],
+      "first_seen_utc": null,
+      "last_seen_utc": "2026-12-07T05:00:00Z",
+      "staleness_h": 1.8,
+      "pm25_sensor_id": null,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": true,
+        "monitor": null
+      },
+      "notes": []
+    },
+    {
+      "source": "waqi",
+      "station_id": "8688",
+      "name": "United Nations International School of Hanoi, Vietnam (Trường Quốc tế Liên Hợp Quốc Hà Nội)",
+      "lat": 21.0811211,
+      "lon": 105.8180306,
+      "distance_km": 7.0,
+      "owner": "UNIS - United Nations International School Of Hanoi; World Air Quality Index Project",
+      "provider": "WAQI",
+      "is_monitor": null,
+      "pollutants": [
+        "pm25"
+      ],
+      "weather_vars": [
+        "dew",
+        "h",
+        "p",
+        "t",
+        "w"
+      ],
+      "first_seen_utc": null,
+      "last_seen_utc": "2026-12-07T05:00:00Z",
+      "staleness_h": 1.8,
+      "pm25_sensor_id": null,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": true,
+        "monitor": null
+      },
+      "notes": []
+    },
+    {
+      "source": "waqi",
+      "station_id": "13251",
+      "name": "Hà Nội/UBND P. Minh Khai, Bắc Từ Liêm, Vietnam",
+      "lat": 21.04975,
+      "lon": 105.74187,
+      "distance_km": 11.9,
+      "owner": "Cổng thông tin quan trắc môi trường thủ đô Hà Nội; World Air Quality Index Project",
+      "provider": "WAQI",
+      "is_monitor": null,
+      "pollutants": [
+        "co",
+        "o3",
+        "pm25",
+        "so2"
+      ],
+      "weather_vars": [
+        "dew",
+        "h",
+        "p",
+        "t",
+        "w"
+      ],
+      "first_seen_utc": null,
+      "last_seen_utc": "2026-12-07T05:00:00Z",
+      "staleness_h": 1.8,
+      "pm25_sensor_id": null,
+      "n_hours": null,
+      "eff_start_utc": null,
+      "coverage": null,
+      "coverage_active": null,
+      "coverage_window": null,
+      "max_gap_h": null,
+      "missing_internal_h": null,
+      "tail_gap_h": null,
+      "top_gaps": [],
+      "monthly": [],
+      "checks": {
+        "coverage": null,
+        "max_gap": null,
+        "fresh": true,
+        "monitor": null
+      },
+      "notes": []
+    }
+  ]
+}

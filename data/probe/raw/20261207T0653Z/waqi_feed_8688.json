@@ -1,0 +1,211 @@
+{
+  "status": "ok",
+  "data": {
+    "aqi": 108,
+    "idx": 8688,
+    "attributions": [
+      {
+        "url": "http://unishanoi.org/",
+        "name": "UNIS - United Nations International School Of Hanoi",
+        "logo": "Vietnam-Hanoi.UNIS.png"
+      },
+      {
+        "url": "https://waqi.info/",
+        "name": "World Air Quality Index Project"
+      }
+    ],
+    "city": {
+      "geo": [
+        21.0811211,
+        105.8180306
+      ],
+      "name": "United Nations International School of Hanoi, Vietnam (Trường Quốc tế Liên Hợp Quốc Hà Nội)",
+      "url": "https://aqicn.org/city/vietnam/hanoi/unis",
+      "location": ""
+    },
+    "dominentpol": "pm25",
+    "iaqi": {
+      "dew": {
+        "v": 20
+      },
+      "h": {
+        "v": 53
+      },
+      "p": {
+        "v": 1008
+      },
+      "pm25": {
+        "v": 108
+      },
+      "t": {
+        "v": 34
+      },
+      "w": {
+        "v": 2.5
+      }
+    },
+    "time": {
+      "s": "2026-12-07 12:00:00",
+      "tz": "+07:00",
+      "v": 1796644800,
+      "iso": "2026-12-07T12:00:00+07:00"
+    },
+    "forecast": {
+      "daily": {
+        "pm10": [
+          {
+            "avg": 46,
+            "day": "2026-12-05",
+            "max": 46,
+            "min": 46
+          },
+          {
+            "avg": 87,
+            "day": "2026-12-06",
+            "max": 123,
+            "min": 46
+          },
+          {
+            "avg": 92,
+            "day": "2026-12-07",
+            "max": 123,
+            "min": 58
+          },
+          {
+            "avg": 115,
+            "day": "2026-12-08",
+            "max": 123,
+            "min": 59
+          },
+          {
+            "avg": 65,
+            "day": "2026-12-09",
+            "max": 90,
+            "min": 46
+          },
+          {
+            "avg": 43,
+            "day": "2026-12-10",
+            "max": 46,
+            "min": 28
+          },
+          {
+            "avg": 47,
+            "day": "2026-12-11",
+            "max": 49,
+            "min": 46
+          },
+          {
+            "avg": 52,
+            "day": "2026-12-12",
+            "max": 58,
+            "min": 46
+          },
+          {
+            "avg": 68,
+            "day": "2026-12-13",
+            "max": 78,
+            "min": 56
+          }
+        ],
+        "pm25": [
+          {
+            "avg": 138,
+            "day": "2026-12-05",
+            "max": 138,
+            "min": 138
+          },
+          {
+            "avg": 187,
+            "day": "2026-12-06",
+            "max": 252,
+            "min": 138
+          },
+          {
+            "avg": 205,
+            "day": "2026-12-07",
+            "max": 252,
+            "min": 155
+          },
+          {
+            "avg": 240,
+            "day": "2026-12-08",
+            "max": 252,
+            "min": 160
+          },
+          {
+            "avg": 162,
+            "day": "2026-12-09",
+            "max": 192,
+            "min": 138
+          },
+          {
+            "avg": 130,
+            "day": "2026-12-10",
+            "max": 138,
+            "min": 89
+          },
+          {
+            "avg": 140,
+            "day": "2026-12-11",
+            "max": 145,
+            "min": 138
+          },
+          {
+            "avg": 149,
+            "day": "2026-12-12",
+            "max": 159,
+            "min": 139
+          },
+          {
+            "avg": 169,
+            "day": "2026-12-13",
+            "max": 179,
+            "min": 155
+          }
+        ],
+        "uvi": [
+          {
+            "avg": 0,
+            "day": "2026-12-06",
+            "max": 0,
+            "min": 0
+          },
+          {
+            "avg": 1,
+            "day": "2026-12-07",
+            "max": 6,
+            "min": 0
+          },
+          {
+            "avg": 1,
+            "day": "2026-12-08",
+            "max": 5,
+            "min": 0
+          },
+          {
+            "avg": 1,
+            "day": "2026-12-09",
+            "max": 4,
+            "min": 0
+          },
+          {
+            "avg": 0,
+            "day": "2026-12-10",
+            "max": 1,
+            "min": 0
+          },
+          {
+            "avg": 1,
+            "day": "2026-12-11",
+            "max": 3,
+            "min": 0
+          }
+        ]
+      }
+    },
+    "debug": {
+      "sync": "2026-12-07T15:36:50+09:00"
+    }
+  }
+}
